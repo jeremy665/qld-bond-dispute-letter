@@ -1,0 +1,52 @@
+{
+  "name": "qld-bond-dispute-letter",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT library and CLI for Queensland RTA Form 4 / Form 16 rental bond dispute classification, fair-wear-and-tear protection, ATO depreciation estimates, and response letter generation.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "qld-bond-dispute-letter": "./bin/cli.js"
+  },
+  "files": [
+    "src/",
+    "bin/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "queensland",
+    "rta",
+    "form-4",
+    "form-16",
+    "form-14a",
+    "bond-dispute",
+    "brisbane",
+    "tenancy",
+    "fair-wear-and-tear",
+    "australia"
+  ],
+  "author": "Bond Clean Brisbane <info@bondcleanbrisbane.com>",
+  "license": "MIT",
+  "homepage": "https://bondcleanbrisbane.com/brisbane-property-manager-exit-inspection-study-2026/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/qld-bond-dispute-letter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeremy665/qld-bond-dispute-letter/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
